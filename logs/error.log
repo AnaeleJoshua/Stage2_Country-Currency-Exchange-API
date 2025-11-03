@@ -1,0 +1,47 @@
+[2025-11-03 13:52:12] [31merror[39m: ❌ Transaction failed during country refresh:
+[2025-11-03 13:59:52] [31merror[39m: ❌ Transaction failed during country refresh:
+[2025-11-03 14:08:22] [31merror[39m: ❌ Transaction failed during country refresh:
+[2025-11-03 14:11:17] [31merror[39m: ❌ Transaction failed during country refresh:
+[2025-11-03 14:21:43] [31merror[39m: PrismaClientValidationError: 
+Invalid `dbClient.country.upsert()` invocation in
+/home/vboxuser/HNG13_Projects/stage2-Country_Currency-Exchange-API/dist/shared/repositories/countriesRepo.js:38:43
+
+  35 countryUpsert(c, txn) {
+  36     return __awaiter(this, void 0, void 0, function* () {
+  37         const dbClient = txn || this.db;
+→ 38         return yield dbClient.country.upsert({
+               where: {
+                 name: "Antarctica"
+               },
+               update: {
+                 capital: undefined,
+                 region: "Polar",
+                 population: 1000,
+                 flag_url: "https://flagcdn.com/aq.svg",
+                 currency_code: null,
+                 exchange_rate: null,
+                 estimated_gdp: 0,
+                 last_refreshed_at: new Date("2025-11-03T14:21:43.708Z")
+               },
+               create: {
+                 name: "Antarctica",
+                 capital: undefined,
+                 region: "Polar",
+                 population: 1000,
+                 flag_url: "https://flagcdn.com/aq.svg",
+                 exchange_rate: null,
+                 estimated_gdp: 0,
+             +   currency_code: String
+               }
+             })
+
+Argument `currency_code` must not be null.
+    at Nn (/home/vboxuser/HNG13_Projects/stage2-Country_Currency-Exchange-API/prisma/generated/prisma/runtime/library.js:32:1363)
+    at ei.handleRequestError (/home/vboxuser/HNG13_Projects/stage2-Country_Currency-Exchange-API/prisma/generated/prisma/runtime/library.js:124:6911)
+    at ei.handleAndLogRequestError (/home/vboxuser/HNG13_Projects/stage2-Country_Currency-Exchange-API/prisma/generated/prisma/runtime/library.js:124:6593)
+    at ei.request (/home/vboxuser/HNG13_Projects/stage2-Country_Currency-Exchange-API/prisma/generated/prisma/runtime/library.js:124:6300)
+    at async a (/home/vboxuser/HNG13_Projects/stage2-Country_Currency-Exchange-API/prisma/generated/prisma/runtime/library.js:133:9551)
+[2025-11-03 20:08:14] [31merror[39m: Error in getCountryByName: Country 'nigeria' not found.
+[2025-11-03 20:13:14] [31merror[39m: Error in getCountryByName: Country 'nigeria' not found.
+[2025-11-03 20:14:59] [31merror[39m: Error in getCountryByName: Country 'image' not found.
+[2025-11-03 20:15:15] [31merror[39m: Error in getCountryByName: Country 'image' not found.

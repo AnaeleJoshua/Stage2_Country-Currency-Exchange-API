@@ -1,0 +1,32 @@
+// ========================= GENERATORS =========================
+generator client {
+  provider = "prisma-client-js"
+  output   = "./generated/prisma"
+  previewFeatures = ["fullTextSearch", "extendedWhereUnique"]
+ 
+}
+
+// ========================= DATASOURCE =========================
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+// ========================= MODELS =========================
+
+// Country table
+model Country {
+  id          Int       @id @default(autoincrement())
+  name        String    @unique
+  capital     String?
+  region      String?
+  population  Int?
+  flag_url        String?
+  currency_code String?
+  exchange_rate Float?
+  estimated_gdp Float?
+  last_refreshed_at DateTime @default(now())
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+}
+

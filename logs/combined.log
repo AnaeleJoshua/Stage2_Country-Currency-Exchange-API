@@ -1,0 +1,902 @@
+[2025-11-03 13:52:11] [32minfo[39m: Fetched undefined exchange rates from external API.
+[2025-11-03 13:52:12] [32minfo[39m: Fetched {"USD":1,"AED":3.6725,"AFN":66.932932,"ALL":83.780206,"AMD":382.467644,"ANG":1.79,"AOA":918.722309,"ARS":1443,"AUD":1.52792,"AWG":1.79,"AZN":1.702213,"BAM":1.695699,"BBD":2,"BDT":122.141809,"BGN":1.69566,"BHD":0.376,"BIF":2944.715515,"BMD":1,"BND":1.3017,"BOB":6.934231,"BRL":5.382506,"BSD":1,"BTN":88.82635,"BWP":13.856158,"BYN":3.373701,"BZD":2,"CAD":1.401266,"CDF":2299.73933,"CHF":0.804589,"CLF":0.023862,"CLP":943.180414,"CNH":7.121601,"CNY":7.124478,"COP":3869.707695,"CRC":502.442319,"CUP":24,"CVE":95.599454,"CZK":21.093335,"DJF":177.721,"DKK":6.468129,"DOP":64.249764,"DZD":130.178365,"EGP":47.238337,"ERN":15,"ETB":151.820843,"EUR":0.866998,"FJD":2.294591,"FKP":0.761441,"FOK":6.467054,"GBP":0.761442,"GEL":2.711176,"GGP":0.761441,"GHS":10.908011,"GIP":0.761441,"GMD":73.452505,"GNF":8727.670747,"GTQ":7.677598,"GYD":209.236387,"HKD":7.770816,"HNL":26.344914,"HRK":6.532391,"HTG":130.856238,"HUF":336.44897,"IDR":16639.802928,"ILS":3.256761,"IMP":0.761441,"INR":88.826422,"IQD":1307.500218,"IRR":43167.253737,"ISK":125.431655,"JEP":0.761441,"JMD":160.492487,"JOD":0.709,"JPY":154.183175,"KES":129.145944,"KGS":87.399305,"KHR":4024.661983,"KID":1.527919,"KMF":426.534694,"KRW":1428.707755,"KWD":0.306901,"KYD":0.833333,"KZT":528.347959,"LAK":21791.221645,"LBP":89500,"LKR":304.366306,"LRD":183.781614,"LSL":17.324163,"LYD":5.451248,"MAD":9.286266,"MDL":16.998523,"MGA":4495.340914,"MKD":53.202201,"MMK":2101.10986,"MNT":3580.933989,"MOP":8.00394,"MRU":40.059358,"MUR":45.787449,"MVR":15.444048,"MWK":1739.73094,"MXN":18.55796,"MYR":4.188232,"MZN":63.597557,"NAD":17.324163,"NGN":1437.319652,"NIO":36.860575,"NOK":10.117024,"NPR":142.122161,"NZD":1.747459,"OMR":0.384497,"PAB":1,"PEN":3.385762,"PGK":4.249409,"PHP":58.750594,"PKR":283.3273,"PLN":3.688273,"PYG":7109.639986,"QAR":3.64,"RON":4.40069,"RSD":101.529623,"RUB":80.844916,"RWF":1456.520099,"SAR":3.75,"SBD":8.255785,"SCR":14.207408,"SDG":458.947234,"SEK":9.491902,"SGD":1.301701,"SHP":0.761441,"SLE":23.166748,"SLL":23166.748366,"SOS":571.767459,"SRD":39.730345,"SSP":4677.652491,"STN":21.241433,"SYP":11027.504927,"SZL":17.324163,"THB":32.39002,"TJS":9.283906,"TMT":3.498748,"TND":2.948891,"TOP":2.363042,"TRY":42.070456,"TTD":6.787512,"TVD":1.527919,"TWD":30.783311,"TZS":2453.025112,"UAH":41.992604,"UGX":3466.479536,"UYU":39.984859,"UZS":12164.66706,"VES":223.9622,"VND":26163.624646,"VUV":121.276162,"WST":2.770544,"XAF":568.712926,"XCD":2.7,"XCG":1.79,"XDR":0.734191,"XOF":568.712926,"XPF":103.460518,"YER":238.860844,"ZAR":17.324178,"ZMW":22.211974,"ZWL":26.3865} exchange rates from external API.
+[2025-11-03 13:52:12] [31merror[39m: ❌ Transaction failed during country refresh:
+[2025-11-03 13:52:12] [32minfo[39m: Country and exchange data cached successfully
+[2025-11-03 13:59:51] [32minfo[39m: ✅ Successfully fetched data from: https://restcountries.com/v2/all?fields=name,capital,region,population,flag,currencies
+[2025-11-03 13:59:52] [32minfo[39m: ✅ Successfully fetched data from: https://open.er-api.com/v6/latest/USD
+[2025-11-03 13:59:52] [31merror[39m: ❌ Transaction failed during country refresh:
+[2025-11-03 13:59:52] [32minfo[39m: Country and exchange data cached successfully
+[2025-11-03 14:08:21] [32minfo[39m: ✅ Successfully fetched data from: https://restcountries.com/v2/all?fields=name,capital,region,population,flag,currencies
+[2025-11-03 14:08:21] [32minfo[39m: Response data: [{"name":"Afghanistan","capital":"Kabul","region":"Asia","population":40218234,"currencies":[{"code":"AFN","name":"Afghan afghani","symbol":"؋"}],"flag":"https://upload.wikimedia.org/wikipedia/commons/5/5c/Flag_of_the_Taliban.svg","independent":false},{"name":"Åland Islands","capital":"Mariehamn","region":"Europe","population":28875,"currencies":[{"code":"EUR","name":"Euro","symbol":"€"}],"flag":"https://flagcdn.com/ax.svg","independent":false},{"name":"Albania","capital":"Tirana","region":"Euro...
+[2025-11-03 14:08:21] [32minfo[39m: ✅ Successfully fetched data from: https://open.er-api.com/v6/latest/USD
+[2025-11-03 14:08:21] [32minfo[39m: Response data: {"result":"success","provider":"https://www.exchangerate-api.com","documentation":"https://www.exchangerate-api.com/docs/free","terms_of_use":"https://www.exchangerate-api.com/terms","time_last_update_unix":1762128152,"time_last_update_utc":"Mon, 03 Nov 2025 00:02:32 +0000","time_next_update_unix":1762215742,"time_next_update_utc":"Tue, 04 Nov 2025 00:22:22 +0000","time_eol_unix":0,"base_code":"USD","rates":{"USD":1,"AED":3.6725,"AFN":66.932932,"ALL":83.780206,"AMD":382.467644,"ANG":1.79,"AOA":9...
+[2025-11-03 14:08:22] [32minfo[39m: Processing country: Afghanistan with currency: AFN
+[2025-11-03 14:08:22] [32minfo[39m: Found exchange rate for AFN: 66.932932
+[2025-11-03 14:08:22] [32minfo[39m: Processing country: Åland Islands with currency: EUR
+[2025-11-03 14:08:22] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:08:22] [32minfo[39m: Processing country: Albania with currency: ALL
+[2025-11-03 14:08:22] [32minfo[39m: Found exchange rate for ALL: 83.780206
+[2025-11-03 14:08:22] [32minfo[39m: Processing country: Algeria with currency: DZD
+[2025-11-03 14:08:22] [32minfo[39m: Found exchange rate for DZD: 130.178365
+[2025-11-03 14:08:22] [32minfo[39m: Processing country: American Samoa with currency: USD
+[2025-11-03 14:08:22] [32minfo[39m: Found exchange rate for USD: 1
+[2025-11-03 14:08:22] [32minfo[39m: Processing country: Andorra with currency: EUR
+[2025-11-03 14:08:22] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:08:22] [32minfo[39m: Processing country: Angola with currency: AOA
+[2025-11-03 14:08:22] [32minfo[39m: Found exchange rate for AOA: 918.722309
+[2025-11-03 14:08:22] [32minfo[39m: Processing country: Anguilla with currency: XCD
+[2025-11-03 14:08:22] [32minfo[39m: Found exchange rate for XCD: 2.7
+[2025-11-03 14:08:22] [32minfo[39m: Processing country: Antarctica with currency: null
+[2025-11-03 14:08:22] [31merror[39m: ❌ Transaction failed during country refresh:
+[2025-11-03 14:08:22] [32minfo[39m: Country and exchange data cached successfully
+[2025-11-03 14:11:16] [32minfo[39m: ✅ Successfully fetched data from: https://restcountries.com/v2/all?fields=name,capital,region,population,flag,currencies
+[2025-11-03 14:11:16] [32minfo[39m: Response data: [{"name":"Afghanistan","capital":"Kabul","region":"Asia","population":40218234,"currencies":[{"code":"AFN","name":"Afghan afghani","symbol":"؋"}],"flag":"https://upload.wikimedia.org/wikipedia/commons/5/5c/Flag_of_the_Taliban.svg","independent":false},{"name":"Åland Islands","capital":"Mariehamn","region":"Europe","population":28875,"currencies":[{"code":"EUR","name":"Euro","symbol":"€"}],"flag":"https://flagcdn.com/ax.svg","independent":false},{"name":"Albania","capital":"Tirana","region":"Euro...
+[2025-11-03 14:11:17] [32minfo[39m: ✅ Successfully fetched data from: https://open.er-api.com/v6/latest/USD
+[2025-11-03 14:11:17] [32minfo[39m: Response data: {"result":"success","provider":"https://www.exchangerate-api.com","documentation":"https://www.exchangerate-api.com/docs/free","terms_of_use":"https://www.exchangerate-api.com/terms","time_last_update_unix":1762128152,"time_last_update_utc":"Mon, 03 Nov 2025 00:02:32 +0000","time_next_update_unix":1762215742,"time_next_update_utc":"Tue, 04 Nov 2025 00:22:22 +0000","time_eol_unix":0,"base_code":"USD","rates":{"USD":1,"AED":3.6725,"AFN":66.932932,"ALL":83.780206,"AMD":382.467644,"ANG":1.79,"AOA":9...
+[2025-11-03 14:11:17] [32minfo[39m: Processing country: Afghanistan with currency: AFN
+[2025-11-03 14:11:17] [32minfo[39m: Found exchange rate for AFN: 66.932932
+[2025-11-03 14:11:17] [32minfo[39m: Estimated GDP for Afghanistan: 691605551.2703373
+[2025-11-03 14:11:17] [32minfo[39m: Processing country: Åland Islands with currency: EUR
+[2025-11-03 14:11:17] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:11:17] [32minfo[39m: Estimated GDP for Åland Islands: 33604316.272932574
+[2025-11-03 14:11:17] [32minfo[39m: Processing country: Albania with currency: ALL
+[2025-11-03 14:11:17] [32minfo[39m: Found exchange rate for ALL: 83.780206
+[2025-11-03 14:11:17] [32minfo[39m: Estimated GDP for Albania: 55345675.110896714
+[2025-11-03 14:11:17] [32minfo[39m: Processing country: Algeria with currency: DZD
+[2025-11-03 14:11:17] [32minfo[39m: Found exchange rate for DZD: 130.178365
+[2025-11-03 14:11:17] [32minfo[39m: Estimated GDP for Algeria: 474544291.5956119
+[2025-11-03 14:11:17] [32minfo[39m: Processing country: American Samoa with currency: USD
+[2025-11-03 14:11:17] [32minfo[39m: Found exchange rate for USD: 1
+[2025-11-03 14:11:17] [32minfo[39m: Estimated GDP for American Samoa: 91516626
+[2025-11-03 14:11:17] [32minfo[39m: Processing country: Andorra with currency: EUR
+[2025-11-03 14:11:17] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:11:17] [32minfo[39m: Estimated GDP for Andorra: 155154181.4398649
+[2025-11-03 14:11:17] [32minfo[39m: Processing country: Angola with currency: AOA
+[2025-11-03 14:11:17] [32minfo[39m: Found exchange rate for AOA: 918.722309
+[2025-11-03 14:11:17] [32minfo[39m: Estimated GDP for Angola: 54662499.22532359
+[2025-11-03 14:11:17] [32minfo[39m: Processing country: Anguilla with currency: XCD
+[2025-11-03 14:11:17] [32minfo[39m: Found exchange rate for XCD: 2.7
+[2025-11-03 14:11:17] [32minfo[39m: Estimated GDP for Anguilla: 9481168.888888888
+[2025-11-03 14:11:17] [32minfo[39m: Processing country: Antarctica with currency: null
+[2025-11-03 14:11:17] [33mwarn[39m: No currency found for country: Antarctica
+[2025-11-03 14:11:17] [31merror[39m: ❌ Transaction failed during country refresh:
+[2025-11-03 14:11:17] [32minfo[39m: Country and exchange data cached successfully
+[2025-11-03 14:21:43] [32minfo[39m: ✅ Successfully fetched data from: https://restcountries.com/v2/all?fields=name,capital,region,population,flag,currencies
+[2025-11-03 14:21:43] [32minfo[39m: Response data: [{"name":"Afghanistan","capital":"Kabul","region":"Asia","population":40218234,"currencies":[{"code":"AFN","name":"Afghan afghani","symbol":"؋"}],"flag":"https://upload.wikimedia.org/wikipedia/commons/5/5c/Flag_of_the_Taliban.svg","independent":false},{"name":"Åland Islands","capital":"Mariehamn","region":"Europe","population":28875,"currencies":[{"code":"EUR","name":"Euro","symbol":"€"}],"flag":"https://flagcdn.com/ax.svg","independent":false},{"name":"Albania","capital":"Tirana","region":"Euro...
+[2025-11-03 14:21:43] [32minfo[39m: ✅ Successfully fetched data from: https://open.er-api.com/v6/latest/USD
+[2025-11-03 14:21:43] [32minfo[39m: Response data: {"result":"success","provider":"https://www.exchangerate-api.com","documentation":"https://www.exchangerate-api.com/docs/free","terms_of_use":"https://www.exchangerate-api.com/terms","time_last_update_unix":1762128152,"time_last_update_utc":"Mon, 03 Nov 2025 00:02:32 +0000","time_next_update_unix":1762215742,"time_next_update_utc":"Tue, 04 Nov 2025 00:22:22 +0000","time_eol_unix":0,"base_code":"USD","rates":{"USD":1,"AED":3.6725,"AFN":66.932932,"ALL":83.780206,"AMD":382.467644,"ANG":1.79,"AOA":9...
+[2025-11-03 14:21:43] [32minfo[39m: Processing country: Afghanistan with currency: AFN
+[2025-11-03 14:21:43] [32minfo[39m: Found exchange rate for AFN: 66.932932
+[2025-11-03 14:21:43] [32minfo[39m: Estimated GDP for Afghanistan: 1194536781.863971
+[2025-11-03 14:21:43] [32minfo[39m: Processing country: Åland Islands with currency: EUR
+[2025-11-03 14:21:43] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:21:43] [32minfo[39m: Estimated GDP for Åland Islands: 58849184.196503334
+[2025-11-03 14:21:43] [32minfo[39m: Processing country: Albania with currency: ALL
+[2025-11-03 14:21:43] [32minfo[39m: Found exchange rate for ALL: 83.780206
+[2025-11-03 14:21:43] [32minfo[39m: Estimated GDP for Albania: 63237683.862940125
+[2025-11-03 14:21:43] [32minfo[39m: Processing country: Algeria with currency: DZD
+[2025-11-03 14:21:43] [32minfo[39m: Found exchange rate for DZD: 130.178365
+[2025-11-03 14:21:43] [32minfo[39m: Estimated GDP for Algeria: 632153430.4106523
+[2025-11-03 14:21:43] [32minfo[39m: Processing country: American Samoa with currency: USD
+[2025-11-03 14:21:43] [32minfo[39m: Found exchange rate for USD: 1
+[2025-11-03 14:21:43] [32minfo[39m: Estimated GDP for American Samoa: 110338803
+[2025-11-03 14:21:43] [32minfo[39m: Processing country: Andorra with currency: EUR
+[2025-11-03 14:21:43] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:21:43] [32minfo[39m: Estimated GDP for Andorra: 174492755.4619503
+[2025-11-03 14:21:43] [32minfo[39m: Processing country: Angola with currency: AOA
+[2025-11-03 14:21:43] [32minfo[39m: Found exchange rate for AOA: 918.722309
+[2025-11-03 14:21:43] [32minfo[39m: Estimated GDP for Angola: 45182419.189518124
+[2025-11-03 14:21:43] [32minfo[39m: Processing country: Anguilla with currency: XCD
+[2025-11-03 14:21:43] [32minfo[39m: Found exchange rate for XCD: 2.7
+[2025-11-03 14:21:43] [32minfo[39m: Estimated GDP for Anguilla: 7827071.111111111
+[2025-11-03 14:21:43] [32minfo[39m: Processing country: Antarctica with currency: null
+[2025-11-03 14:21:43] [33mwarn[39m: No currency found for country: Antarctica
+[2025-11-03 14:21:43] [31merror[39m: PrismaClientValidationError: 
+Invalid `dbClient.country.upsert()` invocation in
+/home/vboxuser/HNG13_Projects/stage2-Country_Currency-Exchange-API/dist/shared/repositories/countriesRepo.js:38:43
+
+  35 countryUpsert(c, txn) {
+  36     return __awaiter(this, void 0, void 0, function* () {
+  37         const dbClient = txn || this.db;
+→ 38         return yield dbClient.country.upsert({
+               where: {
+                 name: "Antarctica"
+               },
+               update: {
+                 capital: undefined,
+                 region: "Polar",
+                 population: 1000,
+                 flag_url: "https://flagcdn.com/aq.svg",
+                 currency_code: null,
+                 exchange_rate: null,
+                 estimated_gdp: 0,
+                 last_refreshed_at: new Date("2025-11-03T14:21:43.708Z")
+               },
+               create: {
+                 name: "Antarctica",
+                 capital: undefined,
+                 region: "Polar",
+                 population: 1000,
+                 flag_url: "https://flagcdn.com/aq.svg",
+                 exchange_rate: null,
+                 estimated_gdp: 0,
+             +   currency_code: String
+               }
+             })
+
+Argument `currency_code` must not be null.
+    at Nn (/home/vboxuser/HNG13_Projects/stage2-Country_Currency-Exchange-API/prisma/generated/prisma/runtime/library.js:32:1363)
+    at ei.handleRequestError (/home/vboxuser/HNG13_Projects/stage2-Country_Currency-Exchange-API/prisma/generated/prisma/runtime/library.js:124:6911)
+    at ei.handleAndLogRequestError (/home/vboxuser/HNG13_Projects/stage2-Country_Currency-Exchange-API/prisma/generated/prisma/runtime/library.js:124:6593)
+    at ei.request (/home/vboxuser/HNG13_Projects/stage2-Country_Currency-Exchange-API/prisma/generated/prisma/runtime/library.js:124:6300)
+    at async a (/home/vboxuser/HNG13_Projects/stage2-Country_Currency-Exchange-API/prisma/generated/prisma/runtime/library.js:133:9551)
+[2025-11-03 14:34:00] [32minfo[39m: ✅ Successfully fetched data from: https://restcountries.com/v2/all?fields=name,capital,region,population,flag,currencies
+[2025-11-03 14:34:00] [32minfo[39m: Response data: [{"name":"Afghanistan","capital":"Kabul","region":"Asia","population":40218234,"currencies":[{"code":"AFN","name":"Afghan afghani","symbol":"؋"}],"flag":"https://upload.wikimedia.org/wikipedia/commons/5/5c/Flag_of_the_Taliban.svg","independent":false},{"name":"Åland Islands","capital":"Mariehamn","region":"Europe","population":28875,"currencies":[{"code":"EUR","name":"Euro","symbol":"€"}],"flag":"https://flagcdn.com/ax.svg","independent":false},{"name":"Albania","capital":"Tirana","region":"Euro...
+[2025-11-03 14:34:01] [32minfo[39m: ✅ Successfully fetched data from: https://open.er-api.com/v6/latest/USD
+[2025-11-03 14:34:01] [32minfo[39m: Response data: {"result":"success","provider":"https://www.exchangerate-api.com","documentation":"https://www.exchangerate-api.com/docs/free","terms_of_use":"https://www.exchangerate-api.com/terms","time_last_update_unix":1762128152,"time_last_update_utc":"Mon, 03 Nov 2025 00:02:32 +0000","time_next_update_unix":1762215822,"time_next_update_utc":"Tue, 04 Nov 2025 00:23:42 +0000","time_eol_unix":0,"base_code":"USD","rates":{"USD":1,"AED":3.6725,"AFN":66.932932,"ALL":83.780206,"AMD":382.467644,"ANG":1.79,"AOA":9...
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Afghanistan with currency: AFN
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for AFN: 66.932932
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Afghanistan: 935560246.1580497
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Åland Islands with currency: EUR
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Åland Islands: 53420538.45568271
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Albania with currency: ALL
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for ALL: 83.780206
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Albania: 40239083.25076211
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Algeria with currency: DZD
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for DZD: 130.178365
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Algeria: 680912684.6845863
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: American Samoa with currency: USD
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for USD: 1
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for American Samoa: 58508820
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Andorra with currency: EUR
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Andorra: 120130865.35378397
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Angola with currency: AOA
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for AOA: 918.722309
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Angola: 62854719.33173662
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Anguilla with currency: XCD
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for XCD: 2.7
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Anguilla: 8479742.222222222
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Antarctica with currency: null
+[2025-11-03 14:34:01] [33mwarn[39m: No currency found for country: Antarctica
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Antigua and Barbuda with currency: XCD
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for XCD: 2.7
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Antigua and Barbuda: 65394142.22222222
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Argentina with currency: ARS
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for ARS: 1443
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Argentina: 46634608.12820513
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Armenia with currency: AMD
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for AMD: 382.467644
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Armenia: 9335945.212662224
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Aruba with currency: AWG
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for AWG: 1.79
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Aruba: 116428621.22905028
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Australia with currency: AUD
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for AUD: 1.52792
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Australia: 22410090615.346355
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Austria with currency: EUR
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Austria: 11118247798.72618
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Azerbaijan with currency: AZN
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for AZN: 1.702213
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Azerbaijan: 11813457378.130705
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Bahamas with currency: BSD
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for BSD: 1
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Bahamas: 700374688
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Bahrain with currency: BHD
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for BHD: 0.376
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Bahrain: 7344864917.553191
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Bangladesh with currency: BDT
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for BDT: 122.141809
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Bangladesh: 1810828275.590711
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Barbados with currency: BBD
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for BBD: 2
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Barbados: 160065647
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Belarus with currency: BYN
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for BYN: 3.373701
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Belarus: 4187237719.940208
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Belgium with currency: EUR
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Belgium: 23258663532.095806
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Belize with currency: BZD
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for BZD: 2
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Belize: 352888637.5
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Benin with currency: XOF
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for XOF: 568.712926
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Benin: 31442431.202979196
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Bermuda with currency: BMD
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for BMD: 1
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Bermuda: 72849420
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Bhutan with currency: BTN
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for BTN: 88.82635
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Bhutan: 16053107.844687978
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Bolivia (Plurinational State of) with currency: BOB
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for BOB: 6.934231
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Bolivia (Plurinational State of): 2509937473.816491
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Bonaire, Sint Eustatius and Saba with currency: USD
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for USD: 1
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Bonaire, Sint Eustatius and Saba: 18104320
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Bosnia and Herzegovina with currency: BAM
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for BAM: 1.695699
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Bosnia and Herzegovina: 2122460445.5153892
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Botswana with currency: BWP
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for BWP: 13.856158
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Botswana: 247277609.34885412
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Bouvet Island with currency: NOK
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for NOK: 10.117024
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Bouvet Island: 0
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Brazil with currency: BRL
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for BRL: 5.382506
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Brazil: 68121611109.21195
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: British Indian Ocean Territory with currency: USD
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for USD: 1
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for British Indian Ocean Territory: 3609000
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: United States Minor Outlying Islands with currency: GBP
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for GBP: 0.761442
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for United States Minor Outlying Islands: 641020.5898807789
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Virgin Islands (British) with currency: USD
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for USD: 1
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Virgin Islands (British): 56331531
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Virgin Islands (U.S.) with currency: USD
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for USD: 1
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Virgin Islands (U.S.): 210135330
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Brunei Darussalam with currency: BND
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for BND: 1.3017
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Brunei Darussalam: 537737420.2965353
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Bulgaria with currency: BGN
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for BGN: 1.69566
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Bulgaria: 4947304157.673119
+[2025-11-03 14:34:01] [32minfo[39m: Processing country: Burkina Faso with currency: XOF
+[2025-11-03 14:34:01] [32minfo[39m: Found exchange rate for XOF: 568.712926
+[2025-11-03 14:34:01] [32minfo[39m: Estimated GDP for Burkina Faso: 70864434.65855038
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Burundi with currency: BIF
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for BIF: 2944.715515
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Burundi: 5653209.38990604
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Cambodia with currency: KHR
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for KHR: 4024.661983
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Cambodia: 6364127.889544557
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Cameroon with currency: XAF
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for XAF: 568.712926
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Cameroon: 73469738.46696074
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Canada with currency: CAD
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for CAD: 1.401266
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Canada: 48575631791.53709
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Cabo Verde with currency: CVE
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for CVE: 95.599454
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Cabo Verde: 10951165.097658403
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Cayman Islands with currency: KYD
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for KYD: 0.833333
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Cayman Islands: 120819696.32787853
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Central African Republic with currency: XAF
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for XAF: 568.712926
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Central African Republic: 9154857.141404238
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Chad with currency: XAF
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for XAF: 568.712926
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Chad: 41070934.79004203
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Chile with currency: CLP
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for CLP: 943.180414
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Chile: 26469770.34660942
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: China with currency: CNY
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for CNY: 7.124478
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for China: 234391262349.3258
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Christmas Island with currency: AUD
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for AUD: 1.52792
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Christmas Island: 2004303.8902560344
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Cocos (Keeling) Islands with currency: AUD
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for AUD: 1.52792
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Cocos (Keeling) Islands: 502873.1870778575
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Colombia with currency: COP
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for COP: 3869.707695
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Colombia: 15003037.753734006
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Comoros with currency: KMF
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for KMF: 426.534694
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Comoros: 2795117.8691222714
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Congo with currency: XAF
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for XAF: 568.712926
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Congo: 14796727.690342667
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Congo (Democratic Republic of the) with currency: CDF
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for CDF: 2299.73933
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Congo (Democratic Republic of the): 75162218.37194045
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Cook Islands with currency: NZD
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for NZD: 1.747459
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Cook Islands: 13765644.85919269
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Costa Rica with currency: CRC
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for CRC: 502.442319
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Costa Rica: 14802507.986991439
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Croatia with currency: EUR
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Croatia: 8374502363.3272505
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Cuba with currency: CUC
+[2025-11-03 14:34:02] [33mwarn[39m: Unknown currency or missing rate for currency: CUC in country: Cuba
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Curaçao with currency: ANG
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for ANG: 1.79
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Curaçao: 144535400
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Cyprus with currency: EUR
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Cyprus: 2683494825.8242807
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Czech Republic with currency: CZK
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for CZK: 21.093335
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Czech Republic: 856182128.0513489
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Denmark with currency: DKK
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for DKK: 6.468129
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Denmark: 1243250732.3215106
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Djibouti with currency: DJF
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for DJF: 177.721
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Djibouti: 9028281.67746074
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Dominica with currency: XCD
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for XCD: 2.7
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Dominica: 53060033.33333333
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Dominican Republic with currency: DOP
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for DOP: 64.249764
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Dominican Republic: 189100344.08842343
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Ecuador with currency: USD
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for USD: 1
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Ecuador: 30981213360
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Egypt with currency: EGP
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for EGP: 47.238337
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Egypt: 3507308025.1957216
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: El Salvador with currency: USD
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for USD: 1
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for El Salvador: 8256933873
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Equatorial Guinea with currency: XAF
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for XAF: 568.712926
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Equatorial Guinea: 4393633.713540739
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Eritrea with currency: ERN
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for ERN: 15
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Eritrea: 395691200
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Estonia with currency: EUR
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Estonia: 2648302908.4265475
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Ethiopia with currency: ETB
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for ETB: 151.820843
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Ethiopia: 1300924376.9908457
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Falkland Islands (Malvinas) with currency: FKP
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for FKP: 0.761441
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Falkland Islands (Malvinas): 5005221.678370353
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Faroe Islands with currency: DKK
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for DKK: 6.468129
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Faroe Islands: 7947581.132039883
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Fiji with currency: FJD
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for FJD: 2.294591
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Fiji: 725096570.1512818
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Finland with currency: EUR
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Finland: 7182934209.767496
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: France with currency: EUR
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for France: 148075270888.74484
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: French Guiana with currency: EUR
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for French Guiana: 513193419.1313013
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: French Polynesia with currency: XPF
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for XPF: 103.460518
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for French Polynesia: 4789408.226237568
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: French Southern Territories with currency: EUR
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for French Southern Territories: 266113.64732098574
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Gabon with currency: XAF
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for XAF: 568.712926
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Gabon: 6563145.807591508
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Gambia with currency: GMD
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for GMD: 73.452505
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Gambia: 61722356.017674275
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Georgia with currency: GEL
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for GEL: 2.711176
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Georgia: 2179487425.3829336
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Germany with currency: EUR
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Germany: 168785675341.8116
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Ghana with currency: GHS
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for GHS: 10.908011
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Ghana: 5346888425.855089
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Gibraltar with currency: GIP
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for GIP: 0.761441
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Gibraltar: 59245889.04458783
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Greece with currency: EUR
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Greece: 18019961340.164566
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Greenland with currency: DKK
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for DKK: 6.468129
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Greenland: 10666640.693158716
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Grenada with currency: XCD
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for XCD: 2.7
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Grenada: 53759077.777777776
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Guadeloupe with currency: EUR
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Guadeloupe: 592584398.1185654
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Guam with currency: USD
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for USD: 1
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Guam: 251993019
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Guatemala with currency: GTQ
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for GTQ: 7.677598
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Guatemala: 3333197374.230847
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Guernsey with currency: GBP
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for GBP: 0.761442
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Guernsey: 106481797.69437462
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Guinea with currency: GNF
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for GNF: 8727.670747
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Guinea: 2986889.9590375437
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Guinea-Bissau with currency: XOF
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for XOF: 568.712926
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Guinea-Bissau: 4976115.355605615
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Guyana with currency: GYD
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for GYD: 209.236387
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Guyana: 7198845.796357591
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Haiti with currency: HTG
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for HTG: 130.856238
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Haiti: 118507494.30837223
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Heard Island and McDonald Islands with currency: AUD
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for AUD: 1.52792
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Heard Island and McDonald Islands: 0
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Vatican City with currency: EUR
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Vatican City: 593011.7485853485
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Honduras with currency: HNL
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for HNL: 26.344914
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Honduras: 654920609.5719273
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Hungary with currency: HUF
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for HUF: 336.44897
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Hungary: 29847783.127408594
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Hong Kong with currency: HKD
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for HKD: 7.770816
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Hong Kong: 1915986943.9708776
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Iceland with currency: ISK
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for ISK: 125.431655
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Iceland: 4492977.869103298
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: India with currency: INR
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for INR: 88.826422
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for India: 28974578960.58225
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Indonesia with currency: IDR
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for IDR: 16639.802928
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Indonesia: 32875824.57358776
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Ivory Coast with currency: XOF
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for XOF: 568.712926
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Ivory Coast: 71243378.77279054
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Iran (Islamic Republic of) with currency: IRR
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for IRR: 43167.253737
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Iran (Islamic Republic of): 3335026.182557544
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Iraq with currency: IQD
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for IQD: 1307.500218
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Iraq: 33623853.49827911
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Ireland with currency: EUR
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Ireland: 11135898228.138933
+[2025-11-03 14:34:02] [32minfo[39m: Processing country: Isle of Man with currency: GBP
+[2025-11-03 14:34:02] [32minfo[39m: Found exchange rate for GBP: 0.761442
+[2025-11-03 14:34:02] [32minfo[39m: Estimated GDP for Isle of Man: 149529245.8256834
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Israel with currency: ILS
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for ILS: 3.256761
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Israel: 4913021987.182971
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Italy with currency: EUR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Italy: 93074841193.40529
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Jamaica with currency: JMD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for JMD: 160.492487
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Jamaica: 25166434.13968655
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Japan with currency: JPY
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for JPY: 154.183175
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Japan: 1356435077.3163154
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Jersey with currency: GBP
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for GBP: 0.761442
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Jersey: 141911793.67568377
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Jordan with currency: JOD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for JOD: 0.709
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Jordan: 23298848603.667137
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Kazakhstan with currency: KZT
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for KZT: 528.347959
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Kazakhstan: 45506359.34225309
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Kenya with currency: KES
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for KES: 129.145944
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Kenya: 667426256.143205
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Kiribati with currency: AUD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for AUD: 1.52792
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Kiribati: 127113458.8198335
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Kuwait with currency: KWD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for KWD: 0.306901
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Kuwait: 18047905386.427547
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Kyrgyzstan with currency: KGS
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for KGS: 87.399305
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Kyrgyzstan: 122179369.73297442
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Lao People's Democratic Republic with currency: LAK
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for LAK: 21791.221645
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Lao People's Democratic Republic: 657067.0722944684
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Latvia with currency: EUR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Latvia: 2274405795.6304398
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Lebanon with currency: LBP
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for LBP: 89500
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Lebanon: 130636.67202234636
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Lesotho with currency: LSL
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for LSL: 17.324163
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Lesotho: 192657423.9690541
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Liberia with currency: LRD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for LRD: 183.781614
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Liberia: 35831089.46904776
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Libya with currency: LYD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for LYD: 5.451248
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Libya: 1947469352.889467
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Liechtenstein with currency: CHF
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for CHF: 0.804589
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Liechtenstein: 68065474.42234482
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Lithuania with currency: EUR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Lithuania: 4329055084.325454
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Luxembourg with currency: EUR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Luxembourg: 867101164.016526
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Macao with currency: MOP
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for MOP: 8.00394
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Macao: 94757264.04745662
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: North Macedonia with currency: MKD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for MKD: 53.202201
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for North Macedonia: 50515958.91681248
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Madagascar with currency: MGA
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for MGA: 4495.340914
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Madagascar: 10798370.409644086
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Malawi with currency: MWK
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for MWK: 1739.73094
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Malawi: 13063161.674873702
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Malaysia with currency: MYR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for MYR: 4.188232
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Malaysia: 15293400662.14097
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Maldives with currency: MVR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for MVR: 15.444048
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Maldives: 63770037.751760416
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Mali with currency: XOF
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for XOF: 568.712926
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Mali: 55228291.98715979
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Malta with currency: EUR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Malta: 704016814.3409789
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Marshall Islands with currency: USD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for USD: 1
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Marshall Islands: 77840110
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Martinique with currency: EUR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Martinique: 700645512.4463954
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Mauritania with currency: MRO
+[2025-11-03 14:34:03] [33mwarn[39m: Unknown currency or missing rate for currency: MRO in country: Mauritania
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Mauritius with currency: MUR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for MUR: 45.787449
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Mauritius: 30435845.85810841
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Mayotte with currency: EUR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Mayotte: 399653984.207576
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Mexico with currency: MXN
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for MXN: 18.55796
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Mexico: 8719202165.27032
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Micronesia (Federated States of) with currency: USD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for USD: 1
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Micronesia (Federated States of): 141475830
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Moldova (Republic of) with currency: MDL
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for MDL: 16.998523
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Moldova (Republic of): 261034732.25291398
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Monaco with currency: EUR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Monaco: 77401839.45061003
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Mongolia with currency: MNT
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for MNT: 3580.933989
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Mongolia: 1141610.0203348373
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Montenegro with currency: EUR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Montenegro: 827525060.0347406
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Montserrat with currency: XCD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for XCD: 2.7
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Montserrat: 2851114.0740740737
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Morocco with currency: MAD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for MAD: 9.286266
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Morocco: 6359595212.973654
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Mozambique with currency: MZN
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for MZN: 63.597557
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Mozambique: 853168544.8231919
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Myanmar with currency: MMK
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for MMK: 2101.10986
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Myanmar: 49124218.196758166
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Namibia with currency: NAD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for NAD: 17.324163
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Namibia: 161042456.5966044
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Nauru with currency: AUD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for AUD: 1.52792
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Nauru: 10834567.254830096
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Nepal with currency: NPR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for NPR: 142.122161
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Nepal: 224078573.81228533
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Netherlands with currency: EUR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Netherlands: 37738929921.40697
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: New Caledonia with currency: XPF
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for XPF: 103.460518
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for New Caledonia: 4431879.6084125545
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: New Zealand with currency: NZD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for NZD: 1.747459
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for New Zealand: 4745458005.0232935
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Nicaragua with currency: NIO
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for NIO: 36.860575
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Nicaragua: 305702403.014603
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Niger with currency: XOF
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for XOF: 568.712926
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Niger: 82105749.15612169
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Nigeria with currency: NGN
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for NGN: 1437.319652
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Nigeria: 219575170.53207314
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Niue with currency: NZD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for NZD: 1.747459
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Niue: 997688.6439109587
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Norfolk Island with currency: AUD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for AUD: 1.52792
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Norfolk Island: 1574421.4356772606
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Korea (Democratic People's Republic of) with currency: KPW
+[2025-11-03 14:34:03] [33mwarn[39m: Unknown currency or missing rate for currency: KPW in country: Korea (Democratic People's Republic of)
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Northern Mariana Islands with currency: USD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for USD: 1
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Northern Mariana Islands: 110912339
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Norway with currency: NOK
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for NOK: 10.117024
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Norway: 873624242.1684479
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Oman with currency: OMR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for OMR: 0.384497
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Oman: 24796196781.76943
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Pakistan with currency: PKR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for PKR: 283.3273
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Pakistan: 880209713.9915569
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Palau with currency: USD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for USD: 1
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Palau: 32167576
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Palestine, State of with currency: EGP
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for EGP: 47.238337
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Palestine, State of: 179264635.14158002
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Panama with currency: PAB
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for PAB: 1
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Panama: 6131285328
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Papua New Guinea with currency: PGK
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for PGK: 4.249409
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Papua New Guinea: 2511832400.9291644
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Paraguay with currency: PYG
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for PYG: 7109.639986
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Paraguay: 1951262.0719639347
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Peru with currency: PEN
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for PEN: 3.385762
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Peru: 10984895656.57598
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Philippines with currency: PHP
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for PHP: 58.750594
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Philippines: 2488164926.298447
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Pitcairn with currency: NZD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for NZD: 1.747459
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Pitcairn: 63772.59781202306
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Poland with currency: PLN
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for PLN: 3.688273
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Poland: 17945037877.619144
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Portugal with currency: EUR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Portugal: 13800216152.747757
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Puerto Rico with currency: USD
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for USD: 1
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Puerto Rico: 4768692762
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Qatar with currency: QAR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for QAR: 3.64
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Qatar: 1547382500
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Republic of Kosovo with currency: EUR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Republic of Kosovo: 3495475475.1452713
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Réunion with currency: EUR
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Réunion: 1484075188.178058
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Romania with currency: RON
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for RON: 4.40069
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Romania: 6700876923.164322
+[2025-11-03 14:34:03] [32minfo[39m: Processing country: Russian Federation with currency: RUB
+[2025-11-03 14:34:03] [32minfo[39m: Found exchange rate for RUB: 80.844916
+[2025-11-03 14:34:03] [32minfo[39m: Estimated GDP for Russian Federation: 1946463218.0457706
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Rwanda with currency: RWF
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for RWF: 1456.520099
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Rwanda: 12716377.125668487
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Saint Barthélemy with currency: EUR
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Saint Barthélemy: 14152686.626728088
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Saint Helena, Ascension and Tristan da Cunha with currency: SHP
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for SHP: 0.761441
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Saint Helena, Ascension and Tristan da Cunha: 6945994.502528758
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Saint Kitts and Nevis with currency: XCD
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for XCD: 2.7
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Saint Kitts and Nevis: 28802482.962962963
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Saint Lucia with currency: XCD
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for XCD: 2.7
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Saint Lucia: 129696482.59259258
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Saint Martin (French part) with currency: EUR
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Saint Martin (French part): 78522094.62997608
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Saint Pierre and Miquelon with currency: EUR
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Saint Pierre and Miquelon: 10612024.479871925
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Saint Vincent and the Grenadines with currency: XCD
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for XCD: 2.7
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Saint Vincent and the Grenadines: 52514913.33333333
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Samoa with currency: WST
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for WST: 2.770544
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Samoa: 123033014.45492293
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: San Marino with currency: EUR
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for San Marino: 45994512.09806712
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Sao Tome and Principe with currency: STD
+[2025-11-03 14:34:04] [33mwarn[39m: Unknown currency or missing rate for currency: STD in country: Sao Tome and Principe
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Saudi Arabia with currency: SAR
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for SAR: 3.75
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Saudi Arabia: 16274322360.266666
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Senegal with currency: XOF
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for XOF: 568.712926
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Senegal: 31885465.163490936
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Serbia with currency: RSD
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for RSD: 101.529623
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Serbia: 128870529.30355114
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Seychelles with currency: SCR
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for SCR: 14.207408
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Seychelles: 13015156.318450207
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Sierra Leone with currency: SLE
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for SLE: 23.166748
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Sierra Leone: 607396495.1835277
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Singapore with currency: SGD
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for SGD: 1.301701
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Singapore: 8421469981.20152
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Sint Maarten (Dutch part) with currency: ANG
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for ANG: 1.79
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Sint Maarten (Dutch part): 24692400
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Slovakia with currency: EUR
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Slovakia: 9545098987.540916
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Slovenia with currency: EUR
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Slovenia: 4532116274.778027
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Solomon Islands with currency: SBD
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for SBD: 8.255785
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Solomon Islands: 143602507.57499138
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Somalia with currency: SOS
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for SOS: 571.767459
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Somalia: 46753962.53706701
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: South Africa with currency: ZAR
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for ZAR: 17.324178
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for South Africa: 4522395203.397241
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: South Georgia and the South Sandwich Islands with currency: FKP
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for FKP: 0.761441
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for South Georgia and the South Sandwich Islands: 58901.477593142474
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Korea (Republic of) with currency: KRW
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for KRW: 1428.707755
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Korea (Republic of): 66324592.44263009
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Spain with currency: EUR
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for EUR: 0.866998
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Spain: 77280994079.57112
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Sri Lanka with currency: LKR
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for LKR: 304.366306
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Sri Lanka: 118176941.04419035
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Sudan with currency: SDG
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for SDG: 458.947234
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Sudan: 101944551.6976359
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: South Sudan with currency: SSP
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for SSP: 4677.652491
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for South Sudan: 3244938.8989892793
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Suriname with currency: SRD
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for SRD: 39.730345
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Suriname: 27847523.70008365
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Svalbard and Jan Mayen with currency: NOK
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for NOK: 10.117024
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Svalbard and Jan Mayen: 262353.03978719434
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Swaziland with currency: SZL
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for SZL: 17.324163
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Swaziland: 106813909.56665555
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Sweden with currency: SEK
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for SEK: 9.491902
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Sweden: 2131356357.029392
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Switzerland with currency: CHF
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for CHF: 0.804589
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Switzerland: 14641917977.998705
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Syrian Arab Republic with currency: SYP
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for SYP: 11027.504927
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Syrian Arab Republic: 2299563.8778552506
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Taiwan with currency: TWD
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for TWD: 30.783311
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Taiwan: 1472809738.400135
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Tajikistan with currency: TJS
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for TJS: 9.283906
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Tajikistan: 1769063530.3718069
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Tanzania, United Republic of with currency: TZS
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for TZS: 2453.025112
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Tanzania, United Republic of: 46559578.49647974
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Thailand with currency: THB
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for THB: 32.39002
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Thailand: 3566498680.457746
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Timor-Leste with currency: USD
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for USD: 1
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Timor-Leste: 1862958546
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Togo with currency: XOF
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for XOF: 568.712926
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Togo: 17453807.024952337
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Tokelau with currency: NZD
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for NZD: 1.747459
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Tokelau: 1218454.3385567272
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Tonga with currency: TOP
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for TOP: 2.363042
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Tonga: 77381531.94060875
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Trinidad and Tobago with currency: TTD
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for TTD: 6.787512
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Trinidad and Tobago: 234021285.70822415
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Tunisia with currency: TND
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for TND: 2.948891
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Tunisia: 6119937863.42052
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Turkey with currency: TRY
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for TRY: 42.070456
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Turkey: 2205181082.4204044
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Turkmenistan with currency: TMT
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for TMT: 3.498748
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Turkmenistan: 1944460971.7533243
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Turks and Caicos Islands with currency: USD
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for USD: 1
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Turks and Caicos Islands: 68647014
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Tuvalu with currency: AUD
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for AUD: 1.52792
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Tuvalu: 9454159.903659878
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Uganda with currency: UGX
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for UGX: 3466.479536
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Uganda: 24503544.91289286
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Ukraine with currency: UAH
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for UAH: 41.992604
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Ukraine: 1123530867.8880692
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: United Arab Emirates with currency: AED
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for AED: 3.6725
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for United Arab Emirates: 4276638584.0707965
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: United Kingdom of Great Britain and Northern Ireland with currency: GBP
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for GBP: 0.761442
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for United Kingdom of Great Britain and Northern Ireland: 152890026392.02988
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: United States of America with currency: USD
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for USD: 1
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for United States of America: 350241622749
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Uruguay with currency: UYU
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for UYU: 39.984859
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Uruguay: 112852001.62891659
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Uzbekistan with currency: UZS
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for UZS: 12164.66706
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Uzbekistan: 4218269.410654959
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Vanuatu with currency: VUV
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for VUV: 121.276162
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Vanuatu: 4206730.668142351
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Venezuela (Bolivarian Republic of) with currency: VEF
+[2025-11-03 14:34:04] [33mwarn[39m: Unknown currency or missing rate for currency: VEF in country: Venezuela (Bolivarian Republic of)
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Vietnam with currency: VND
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for VND: 26163.624646
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Vietnam: 5242013.111817366
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Wallis and Futuna with currency: XPF
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for XPF: 103.460518
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Wallis and Futuna: 185573.20580977568
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Western Sahara with currency: MAD
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for MAD: 9.286266
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Western Sahara: 73805429.00666426
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Yemen with currency: YER
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for YER: 238.860844
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Yemen: 233876918.16076812
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Zambia with currency: ZMW
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for ZMW: 22.211974
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Zambia: 1582485369.0176299
+[2025-11-03 14:34:04] [32minfo[39m: Processing country: Zimbabwe with currency: ZMW
+[2025-11-03 14:34:04] [32minfo[39m: Found exchange rate for ZMW: 22.211974
+[2025-11-03 14:34:04] [32minfo[39m: Estimated GDP for Zimbabwe: 807652345.0369606
+[2025-11-03 14:34:04] [32minfo[39m: ✅ All countries refreshed and committed successfully.
+[2025-11-03 14:34:05] [32minfo[39m: Summary image saved to /home/vboxuser/HNG13_Projects/stage2-Country_Currency-Exchange-API/cache/summary.png
+[2025-11-03 14:34:05] [32minfo[39m: Country and exchange data cached successfully
+[2025-11-03 20:04:28] [32minfo[39m: ✅ Successfully fetched data from: https://open.er-api.com/v6/latest/USD
+[2025-11-03 20:04:28] [32minfo[39m: Response data: {"result":"success","provider":"https://www.exchangerate-api.com","documentation":"https://www.exchangerate-api.com/docs/free","terms_of_use":"https://www.exchangerate-api.com/terms","time_last_update_unix":1762128152,"time_last_update_utc":"Mon, 03 Nov 2025 00:02:32 +0000","time_next_update_unix":1762216222,"time_next_update_utc":"Tue, 04 Nov 2025 00:30:22 +0000","time_eol_unix":0,"base_code":"USD","rates":{"USD":1,"AED":3.6725,"AFN":66.932932,"ALL":83.780206,"AMD":382.467644,"ANG":1.79,"AOA":9...
+[2025-11-03 20:04:29] [32minfo[39m: ✅ Successfully fetched data from: https://restcountries.com/v2/all?fields=name,capital,region,population,flag,currencies
+[2025-11-03 20:04:29] [32minfo[39m: Response data: [{"name":"Afghanistan","capital":"Kabul","region":"Asia","population":40218234,"currencies":[{"code":"AFN","name":"Afghan afghani","symbol":"؋"}],"flag":"https://upload.wikimedia.org/wikipedia/commons/5/5c/Flag_of_the_Taliban.svg","independent":false},{"name":"Åland Islands","capital":"Mariehamn","region":"Europe","population":28875,"currencies":[{"code":"EUR","name":"Euro","symbol":"€"}],"flag":"https://flagcdn.com/ax.svg","independent":false},{"name":"Albania","capital":"Tirana","region":"Euro...
+[2025-11-03 20:04:32] [32minfo[39m: Summary image saved to /home/vboxuser/HNG13_Projects/stage2-Country_Currency-Exchange-API/cache/summary.png
+[2025-11-03 20:04:32] [32minfo[39m: Country and exchange data cached successfully
+[2025-11-03 20:08:08] [32minfo[39m: Deleted country record: nigeria
+[2025-11-03 20:08:14] [31merror[39m: Error in getCountryByName: Country 'nigeria' not found.
+[2025-11-03 20:13:14] [31merror[39m: Error in getCountryByName: Country 'nigeria' not found.
+[2025-11-03 20:13:26] [32minfo[39m: ✅ Successfully fetched data from: https://open.er-api.com/v6/latest/USD
+[2025-11-03 20:13:26] [32minfo[39m: Response data: {"result":"success","provider":"https://www.exchangerate-api.com","documentation":"https://www.exchangerate-api.com/docs/free","terms_of_use":"https://www.exchangerate-api.com/terms","time_last_update_unix":1762128152,"time_last_update_utc":"Mon, 03 Nov 2025 00:02:32 +0000","time_next_update_unix":1762216222,"time_next_update_utc":"Tue, 04 Nov 2025 00:30:22 +0000","time_eol_unix":0,"base_code":"USD","rates":{"USD":1,"AED":3.6725,"AFN":66.932932,"ALL":83.780206,"AMD":382.467644,"ANG":1.79,"AOA":9...
+[2025-11-03 20:13:28] [32minfo[39m: ✅ Successfully fetched data from: https://restcountries.com/v2/all?fields=name,capital,region,population,flag,currencies
+[2025-11-03 20:13:28] [32minfo[39m: Response data: [{"name":"Afghanistan","capital":"Kabul","region":"Asia","population":40218234,"currencies":[{"code":"AFN","name":"Afghan afghani","symbol":"؋"}],"flag":"https://upload.wikimedia.org/wikipedia/commons/5/5c/Flag_of_the_Taliban.svg","independent":false},{"name":"Åland Islands","capital":"Mariehamn","region":"Europe","population":28875,"currencies":[{"code":"EUR","name":"Euro","symbol":"€"}],"flag":"https://flagcdn.com/ax.svg","independent":false},{"name":"Albania","capital":"Tirana","region":"Euro...
+[2025-11-03 20:13:30] [32minfo[39m: Summary image saved to /home/vboxuser/HNG13_Projects/stage2-Country_Currency-Exchange-API/cache/summary.png
+[2025-11-03 20:13:30] [32minfo[39m: Country and exchange data cached successfully
+[2025-11-03 20:14:59] [31merror[39m: Error in getCountryByName: Country 'image' not found.
+[2025-11-03 20:15:15] [31merror[39m: Error in getCountryByName: Country 'image' not found.
+[2025-11-03 20:16:25] [32minfo[39m: Serving summary image.
+[2025-11-03 20:16:50] [32minfo[39m: Serving summary image.
